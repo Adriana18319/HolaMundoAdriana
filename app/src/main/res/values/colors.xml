@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="black">#FF000000</color>
-    <color name="white">#FFFFFFFF</color>
+    <color name="lila_fondo">#F3E8FF</color>
+    <color name="lila_suave">#E9D5FF</color>
+    <color name="morado_principal">#7E22CE</color>
+    <color name="morado_oscuro">#4C1D95</color>
+    <color name="morado_texto">#2E1065</color>
+    <color name="blanco_tarjeta">#FFFFFF</color>
 </resources>

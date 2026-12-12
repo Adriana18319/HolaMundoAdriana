@@ -5,26 +5,53 @@
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:background="@color/lila_fondo"
+    android:padding="24dp"
     tools:context=".MainActivity">
+
+    <ImageView
+        android:id="@+id/ivIconoSaludo"
+        android:layout_width="72dp"
+        android:layout_height="72dp"
+        android:contentDescription="Icono de saludo"
+        android:src="@android:drawable/sym_action_chat"
+        app:tint="@color/morado_principal"
+        app:layout_constraintBottom_toTopOf="@+id/tvSaludo"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_chainStyle="packed" />
 
     <TextView
         android:id="@+id/tvSaludo"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:gravity="center"
         android:text="Hola Mundo - Adriana"
-        app:layout_constraintBottom_toBottomOf="parent"
+        android:textColor="@color/morado_texto"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toTopOf="@+id/btnSaludar"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent" />
+        app:layout_constraintTop_toBottomOf="@+id/ivIconoSaludo" />
 
     <Button
         android:id="@+id/btnSaludar"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginTop="20dp"
+        android:layout_marginTop="24dp"
+        android:backgroundTint="@color/morado_principal"
+        android:paddingHorizontal="28dp"
+        android:paddingVertical="12dp"
         android:text="Saludar"
+        android:textColor="@color/blanco_tarjeta"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@id/tvSaludo" />
+        app:layout_constraintTop_toBottomOf="@+id/tvSaludo" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>
