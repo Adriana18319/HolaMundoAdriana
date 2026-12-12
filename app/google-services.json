@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1027388586610",
+    "project_id": "holamundoadriana",
+    "storage_bucket": "holamundoadriana.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1027388586610:android:25ee44a2d9cfad60ca60eb",
+        "android_client_info": {
+          "package_name": "com.adriana.holamundofirebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAJUtvC_ib0x_LwmfsnjTQck0eLH4DMjLU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

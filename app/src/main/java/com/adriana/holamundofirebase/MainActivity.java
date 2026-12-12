@@ -9,6 +9,10 @@ import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowCompat;
 import androidx.core.view.WindowInsetsCompat;
+import com.google.firebase.firestore.FieldValue;
+import com.google.firebase.firestore.FirebaseFirestore;
+import java.util.HashMap;
+import java.util.Map;
 
 public class MainActivity extends AppCompatActivity {
 
@@ -24,7 +28,13 @@ public class MainActivity extends AppCompatActivity {
         });
         TextView tvSaludo = findViewById(R.id.tvSaludo);
         Button btnSaludar = findViewById(R.id.btnSaludar);
+        FirebaseFirestore db = FirebaseFirestore.getInstance();
+        Map<String, Object> registro = new HashMap<>();
+        registro.put("mensaje", "Hola Mundo conectado");
+        registro.put("timestamp", FieldValue.serverTimestamp());
 
+        db.collection("mensajes")
+                .add(registro);
         btnSaludar.setOnClickListener(v ->
                 tvSaludo.setText("¡Hola Mundo desde Java!")
         );
